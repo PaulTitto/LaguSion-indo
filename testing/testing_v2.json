@@ -1,0 +1,175 @@
+[
+    {
+        "index": "001",
+        "number": 1,
+        "title": "Di Hadapan Hadirat-Mu",
+        "lyrics": [
+            {
+                "type": "verse",
+                "index": 1,
+                "lines": [
+                    "Di hadapan hadirat -Mu",
+                    "Kami umat-Mu menyembah",
+                    "Mengakui Engkau Tuhan",
+                    "Allah kekal, Maha kuasa"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 2,
+                "lines": [
+                    "Dari debu dan tanahlah",
+                    "kita dijadikan Tuhan",
+                    "Dan bila tersesat kita",
+                    "Tuhan tak akan tinggalkan"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 3,
+                "lines": [
+                    "Kuasa serta kasih Allah",
+                    "Memenuhi seg’nap dunia",
+                    "Tetap teguhlah firman-Nya",
+                    "Hingga penuh hadirat-Nya"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 4,
+                "lines": [
+                    "Di pintu Surga yang suci",
+                    "menyanyi beribu lidah",
+                    "Pada Tuhan kita puji",
+                    "Sekarang dan selamanya"
+                ]
+            }
+        ]
+    },
+    {
+        "index": "002",
+        "number": 2,
+        "title": "Hai Seg’Nap Ciptaan Tuhan",
+        "lyrics": [
+            {
+                "type": "verse",
+                "index": 1,
+                "lines": [
+                    "Hai seg’nap ciptaan Tuhan",
+                    "Nyanyikan lagu pujian",
+                    "Puji Tuhan, Haleluya",
+                    "Pancaran sinar mentari",
+                    "Cahaya bulan berseri"
+                ]
+            },
+            {
+                "type": "refrain",
+                "index": 0,
+                "lines": [
+                    "Puji Tuhan, Puji Tuhan",
+                    "Haleluya, haleluya, haleluya"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 2,
+                "lines": [
+                    "Desiran angin menghembus",
+                    "Awan bergulung menembus",
+                    "Puji Tuhan, Haleluya",
+                    "Di kala fajar merekah",
+                    "Dan waktu senja nyanyilah"
+                ]
+            },
+            {
+                "type": "refrain",
+                "index": 0,
+                "lines": [
+                    "Puji Tuhan, Puji Tuhan",
+                    "Haleluya, haleluya, haleluya"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 3,
+                "lines": [
+                    "Aliran air yang jernih",
+                    "Menyanyikan lagu kasih",
+                    "Puji Tuhan, Haleluya",
+                    "Bagai api yang membara",
+                    "Dan menghangatkan udara"
+                ]
+            },
+            {
+                "type": "refrain",
+                "index": 0,
+                "lines": [
+                    "Puji Tuhan, Puji Tuhan",
+                    "Haleluya, haleluya, haleluya"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 4,
+                "lines": [
+                    "Sembah sujudlah pada-Nya",
+                    "Datang dan t’rima berkat-Nya",
+                    "Puji Tuhan, Haleluya",
+                    "Puji Bapa dan Putra-Nya",
+                    "Puji Roh Kudus, serta-Nya"
+                ]
+            },
+            {
+                "type": "refrain",
+                "index": 0,
+                "lines": [
+                    "Puji Tuhan, Puji Tuhan",
+                    "Haleluya, haleluya, haleluya"
+                ]
+            }
+        ]
+    },
+    {
+        "index": "003",
+        "number": 3,
+        "title": "Tuhan Allah Hadir",
+        "lyrics": [
+            {
+                "type": "verse",
+                "index": 1,
+                "lines": [
+                    "Tuhan Allah hadir pada saat ini",
+                    "Hai sembah sujud di sini",
+                    "Diam dengan hormat, tubuh serta jiwa",
+                    "Tunduklah menghadap Dia",
+                    "Marilah umat-Nya, Dalam kerendahan",
+                    "Hatimu serahkan"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 2,
+                "lines": [
+                    "Tinggallah sertaku, Biarlah jiwaku",
+                    "Jadi bait suci di bumi",
+                    "Masuklah Roh Kudus, Ke dalam hatiku",
+                    "B’ri hormat, kasih dan puji",
+                    "Ke mana ku-pergi, Merendahkan hati",
+                    "Pada-Mu memuji"
+                ]
+            },
+            {
+                "type": "verse",
+                "index": 3,
+                "lines": [
+                    "Dengan sukacita, Ku-buang dosaku",
+                    "Harta dan keangkuhanku",
+                    "Jiwa dan ragaku, Sembahkan pada-Mu",
+                    "Dengan sepenuh hatiku",
+                    "Engkaulah Tuhanku, Hanya Engkau saja",
+                    "Jalanku ke surga"
+                ]
+            }
+        ]
+    }
+]
